@@ -309,9 +309,9 @@ alerting:
 </details></p>
 
 
-[Exporters Installation and Configuration Guide](https://dev.mystrand.org/ohm/oms/-/wikis/Prometheus-Exporters-Installation-and-Configuration-Guide)
+[Exporters Installation and Configuration Guide](https://github.com/bokampavan/monitoring-tech-stack/wiki/Prometheus-Exporters-Installation-and-Configuration-Guide)
 
-[Intro to Monitoring PPT](https://docs.google.com/presentation/d/1pJAV7w2UedS-fr555qQQaYQ0LTFvI2BBiZoz3HBgd2w/edit?usp=sharing)
+[Intro to Monitoring PPT]()
 ## 
 
 <details>
